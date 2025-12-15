@@ -1,0 +1,12 @@
+body { font-family: Arial, sans-serif; margin: 0; padding: 0; background:#f7f7f9; color:#222; }
+.app { max-width: 900px; margin: 2rem auto; padding: 1rem; background: #fff; border-radius:8px; box-shadow: 0 2px 6px rgba(0,0,0,0.05); }
+nav { display:flex; gap:1rem; align-items:center; padding: 1rem 0; }
+.notification { margin: 10px 0; padding: 10px; border-radius:6px; }
+.notification.success { background:#e6ffed; border:1px solid #b7f0c2;}
+.notification.error { background:#ffe6e6; border:1px solid #f5baba;}
+button { cursor: pointer; padding:6px 10px; border-radius:6px; border: 1px solid #ccc; background: #fff;}
+input { padding:6px; margin:4px 0; }
+table { width:100%; border-collapse: collapse; margin-top: 1rem; }
+th, td { padding:8px; border-bottom:1px solid #eee; text-align:left; }
+.blog-item { padding:8px 0; border-bottom:1px dashed #eee; }
+.form { margin: 1rem 0; }
